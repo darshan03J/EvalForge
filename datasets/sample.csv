@@ -1,0 +1,7 @@
+question,answer,reference_answer,model_name,correctness,relevance,clarity,completeness,instruction_following
+What is Python?,"Python is a high-level, interpreted programming language known for readable syntax and a large standard library.",Python is a high-level programming language.,model-alpha,5,5,5,4,5
+What is an API?,An API is a set of rules that lets software systems communicate with each other.,An API allows software systems to communicate.,model-alpha,5,5,4,4,5
+What is machine learning?,Machine learning is when computers learn patterns from data to make predictions.,Machine learning enables computers to learn patterns from data.,model-beta,4,5,4,3,4
+Explain photosynthesis in one sentence.,"Photosynthesis is how plants convert sunlight, water and carbon dioxide into oxygen and glucose. It happens in chloroplasts and has light-dependent and light-independent stages, which I will now explain in several more sentences.","Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to produce oxygen and glucose.",model-beta,4,4,3,5,2
+What is the capital of Australia?,The capital of Australia is Sydney.,The capital of Australia is Canberra.,model-gamma,1,4,5,2,4
+Write a haiku about rain.,"Rain falls on the roof, soft drumming through the quiet night, earth smells new again.",,model-gamma,4,5,5,4,5

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Local data
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Editor backups
+*.save
+*.swp
+*~
+
+# Generated reports / exports
+reports/*
+!reports/.gitkeep
+*.csv
+!datasets/*.csv
+
+# Tests / tools
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+
+# Local AI agent configuration
+.agents/
+.claude/

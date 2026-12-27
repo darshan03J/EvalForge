@@ -1,0 +1,80 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for readable syntax and a large standard library.",
+    "reference_answer": "Python is a high-level programming language.",
+    "model_name": "model-alpha",
+    "scores": {
+      "correctness": 5,
+      "relevance": 5,
+      "clarity": 5,
+      "completeness": 4,
+      "instruction_following": 5
+    }
+  },
+  {
+    "question": "What is an API?",
+    "answer": "An API is a set of rules that lets software systems communicate with each other.",
+    "reference_answer": "An API allows software systems to communicate.",
+    "model_name": "model-alpha",
+    "scores": {
+      "correctness": 5,
+      "relevance": 5,
+      "clarity": 4,
+      "completeness": 4,
+      "instruction_following": 5
+    }
+  },
+  {
+    "question": "What is machine learning?",
+    "answer": "Machine learning is when computers learn patterns from data to make predictions.",
+    "reference_answer": "Machine learning enables computers to learn patterns from data.",
+    "model_name": "model-beta",
+    "scores": {
+      "correctness": 4,
+      "relevance": 5,
+      "clarity": 4,
+      "completeness": 3,
+      "instruction_following": 4
+    }
+  },
+  {
+    "question": "Explain photosynthesis in one sentence.",
+    "answer": "Photosynthesis is how plants convert sunlight, water and carbon dioxide into oxygen and glucose. It happens in chloroplasts and has light-dependent and light-independent stages, which I will now explain in several more sentences.",
+    "reference_answer": "Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to produce oxygen and glucose.",
+    "model_name": "model-beta",
+    "scores": {
+      "correctness": 4,
+      "relevance": 4,
+      "clarity": 3,
+      "completeness": 5,
+      "instruction_following": 2
+    }
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "answer": "The capital of Australia is Sydney.",
+    "reference_answer": "The capital of Australia is Canberra.",
+    "model_name": "model-gamma",
+    "scores": {
+      "correctness": 1,
+      "relevance": 4,
+      "clarity": 5,
+      "completeness": 2,
+      "instruction_following": 4
+    }
+  },
+  {
+    "question": "Write a haiku about rain.",
+    "answer": "Rain falls on the roof, soft drumming through the quiet night, earth smells new again.",
+    "reference_answer": null,
+    "model_name": "model-gamma",
+    "scores": {
+      "correctness": 4,
+      "relevance": 5,
+      "clarity": 5,
+      "completeness": 4,
+      "instruction_following": 5
+    }
+  }
+]
